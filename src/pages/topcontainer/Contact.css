@@ -1,0 +1,105 @@
+.top{
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding: 20px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    flex-direction: column;
+    max-width: 70%;
+    max-height: 50%;
+    color: #333;
+    flex-direction: column;
+    font-weight: bold;
+}
+.contacth2{
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 15px;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.contact-container{
+    padding: 20px;
+    max-width: 1450px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-top: -150px;
+    margin-left: 100px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.inputfield{
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    width: 250px;   
+    min-height:25px;
+    resize: vertical;
+}
+.textareafield{
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 300px;
+    font-size: 16px;
+    min-height:100px;
+    resize: vertical;
+}
+.submitbtn{
+    padding: 12px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    width: 200px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.submitbtn:hover{
+    background-color: #0056b3;
+    transition: background-color 0.2s;
+}
+.submitbtn:active{
+    transform: scale(0.98);
+}
+.forminputs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 130%;
+    margin-top: -80px;
+}   
+.copyrights_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    background-color: #f9f9f9;
+    height: 190px;
+    border: 1px solid #ccc;
+
+}

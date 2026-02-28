@@ -1,0 +1,35 @@
+.elecprods{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 50px;
+
+}
+.elecprod{
+ background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+.elec_img {
+  width: 230px;
+  height: 220px;
+  object-fit: contain;
+}
+.electitle {
+ font-size: 1rem;
+  margin: 10px 0;
+}
+.elecdesc {
+  margin-top:10px;
+  margin-bottom:10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+.elecprice {
+   font-weight: bold;
+   color: #222;
+}

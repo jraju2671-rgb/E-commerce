@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a827a0eb.css",
+    "main.js": "/static/js/main.93c02a81.js",
+    "static/media/Gemini_Generated_Image_9plau49plau49pla.png": "/static/media/Gemini_Generated_Image_9plau49plau49pla.27ecab7528e5809ab76f.png",
+    "static/media/off_cloth.jpg": "/static/media/off_cloth.5dbf7253d5499589791f.jpg",
+    "static/media/banner1.jpg": "/static/media/banner1.899bf88077ba42901657.jpg",
+    "static/media/off_elec.webp": "/static/media/off_elec.f515bfe2df41dd0cb650.webp",
+    "static/media/off.webp": "/static/media/off.3c3bd7416a2be6fb8d46.webp",
+    "static/media/bed.webp": "/static/media/bed.36f1a119c7720e943bc2.webp",
+    "static/media/sport.webp": "/static/media/sport.812ecdbba8dea06d1735.webp",
+    "static/media/book.webp": "/static/media/book.8600be2d8fc1e3523114.webp",
+    "static/media/jewelleries.jpg": "/static/media/jewelleries.df1021a738be83f6a3d5.jpg",
+    "static/media/cloth.webp": "/static/media/cloth.a38134f801b32a469a11.webp",
+    "static/media/furniture.webp": "/static/media/furniture.67c301490ce60b28f373.webp",
+    "static/media/elec.webp": "/static/media/elec.281c4dc8eccb5a15532a.webp",
+    "static/media/homeappliances.webp": "/static/media/homeappliances.43a8a26e4179d1c35965.webp",
+    "index.html": "/index.html",
+    "main.a827a0eb.css.map": "/static/css/main.a827a0eb.css.map",
+    "main.93c02a81.js.map": "/static/js/main.93c02a81.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a827a0eb.css",
+    "static/js/main.93c02a81.js"
+  ]
+}

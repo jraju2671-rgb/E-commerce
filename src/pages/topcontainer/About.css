@@ -1,0 +1,45 @@
+.about-container {
+    padding: 20px;
+    max-width: 1450px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}   
+.tophead{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+    display: flex;
+    color: #007BFF;
+    flex-direction: column;
+    font-weight: bold;
+}
+.tophead hr {
+    width: 120px;
+    border: 2px solid #007BFF;
+    margin: 10px auto 0;
+}
+.welcome {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+.mission, .values, .team {
+    margin-top: 30px;
+}
+.missionh2, .values h2, .team h2 {
+    font-size: 18px;
+    color: #007BFF;
+    margin-bottom: 10px;
+}
+.values-list {
+    list-style-type: disc;
+    padding-left: 50px;
+    color: #333;
+}
+.voltcart {
+    color: #FF5733;
+}

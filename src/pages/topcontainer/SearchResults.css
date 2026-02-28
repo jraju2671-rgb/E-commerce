@@ -1,0 +1,111 @@
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 100px;
+}
+
+.product-contain {
+  background: #fff;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-img {
+  width: 500px;
+  height: 350px;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+  
+
+}
+.product-img.hover{
+  transform: scale(1.03);
+}
+
+.product_title {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.product_price {
+  font-weight: bold;
+  color: #222;
+}
+.product_description {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top:20px;
+  margin-bottom: 20px;
+}
+.prodcon{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 20px;
+}
+.add-to-cartbtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+/* === Sort Button === */
+.search-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-header h2 {
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+}
+
+.sort-btn {
+  background-color: #11c5ea;
+  color: white;
+  border: 2px solid #0e9dbb;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.sort-btn:hover {
+  background-color: #0e9dbb;
+  transform: scale(1.05);
+}
+
+.sort-btn.asc {
+  background-color: #28a745;
+}
+
+.sort-btn.desc {
+  background-color: #dc3545;
+}
+
+.sort-btn.none {
+  background-color: #11c5ea;
+}
